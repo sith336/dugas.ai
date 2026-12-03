@@ -1,0 +1,6 @@
+{
+  "name": "Automate — AI Draft & CleverHumanizer Workspace",
+  "description": "Generate tailored essays or bulleted drafts with Gemini, refine them via CleverHumanizer.ai, and inspect Clever AI Detector levels.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
